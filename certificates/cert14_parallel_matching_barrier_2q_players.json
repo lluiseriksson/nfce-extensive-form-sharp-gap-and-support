@@ -1,0 +1,102 @@
+{
+  "cases": [
+    {
+      "independent_product_support": 16,
+      "labels_m": 2,
+      "pairs_q": 2,
+      "players_2q": 4,
+      "savings_factor": 4,
+      "synchronized_nfce_support": 4
+    },
+    {
+      "independent_product_support": 81,
+      "labels_m": 3,
+      "pairs_q": 2,
+      "players_2q": 4,
+      "savings_factor": 9,
+      "synchronized_nfce_support": 9
+    },
+    {
+      "independent_product_support": 625,
+      "labels_m": 5,
+      "pairs_q": 2,
+      "players_2q": 4,
+      "savings_factor": 25,
+      "synchronized_nfce_support": 25
+    },
+    {
+      "independent_product_support": 64,
+      "labels_m": 2,
+      "pairs_q": 3,
+      "players_2q": 6,
+      "savings_factor": 16,
+      "synchronized_nfce_support": 4
+    },
+    {
+      "independent_product_support": 729,
+      "labels_m": 3,
+      "pairs_q": 3,
+      "players_2q": 6,
+      "savings_factor": 81,
+      "synchronized_nfce_support": 9
+    },
+    {
+      "independent_product_support": 15625,
+      "labels_m": 5,
+      "pairs_q": 3,
+      "players_2q": 6,
+      "savings_factor": 625,
+      "synchronized_nfce_support": 25
+    },
+    {
+      "independent_product_support": 256,
+      "labels_m": 2,
+      "pairs_q": 4,
+      "players_2q": 8,
+      "savings_factor": 64,
+      "synchronized_nfce_support": 4
+    },
+    {
+      "independent_product_support": 6561,
+      "labels_m": 3,
+      "pairs_q": 4,
+      "players_2q": 8,
+      "savings_factor": 729,
+      "synchronized_nfce_support": 9
+    },
+    {
+      "independent_product_support": 390625,
+      "labels_m": 5,
+      "pairs_q": 4,
+      "players_2q": 8,
+      "savings_factor": 15625,
+      "synchronized_nfce_support": 25
+    },
+    {
+      "independent_product_support": 1024,
+      "labels_m": 2,
+      "pairs_q": 5,
+      "players_2q": 10,
+      "savings_factor": 256,
+      "synchronized_nfce_support": 4
+    },
+    {
+      "independent_product_support": 59049,
+      "labels_m": 3,
+      "pairs_q": 5,
+      "players_2q": 10,
+      "savings_factor": 6561,
+      "synchronized_nfce_support": 9
+    },
+    {
+      "independent_product_support": 9765625,
+      "labels_m": 5,
+      "pairs_q": 5,
+      "players_2q": 10,
+      "savings_factor": 390625,
+      "synchronized_nfce_support": 25
+    }
+  ],
+  "certificate": "cert14_parallel_matching_barrier_2q_players",
+  "verified": true
+}

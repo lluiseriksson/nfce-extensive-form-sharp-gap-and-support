@@ -1,0 +1,18 @@
+{
+  "bfs_weights": {
+    "(0, 0, 0)": "2/15",
+    "(0, 0, 1)": "1/30",
+    "(0, 1, 1)": "1/6",
+    "(1, 0, 0)": "1/15",
+    "(1, 0, 1)": "4/15",
+    "(1, 1, 0)": "1/5",
+    "(1, 1, 1)": "2/15"
+  },
+  "certificate": "cert16_prefix_compression_exact_bfs",
+  "compressed_bfs_support_size": 7,
+  "feature_dimension_D": 6,
+  "players": 3,
+  "product_support_size": 8,
+  "regrets_verified_identical": 12,
+  "verified": true
+}

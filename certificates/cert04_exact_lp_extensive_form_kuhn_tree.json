@@ -1,0 +1,16 @@
+{
+  "B_tree": 16,
+  "K_chps": 9,
+  "K_eff": 6,
+  "L_path": 4,
+  "certificate": "cert04_exact_lp_extensive_form_kuhn_tree",
+  "d1": 2,
+  "d2": 1,
+  "exact_nfce_support_size": 2,
+  "leaves_N": 6,
+  "max_regret_p1": "0",
+  "max_regret_p2": "0",
+  "payoff_rank_r1": 2,
+  "payoff_rank_r2": 1,
+  "verified": true
+}

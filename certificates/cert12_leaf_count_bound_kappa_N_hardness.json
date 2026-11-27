@@ -1,0 +1,67 @@
+{
+  "certificate": "cert12_leaf_count_bound_kappa_N_hardness",
+  "r_range": [
+    3,
+    20
+  ],
+  "samples": [
+    {
+      "N_star": 73,
+      "kappa_N": 592,
+      "kappa_d": 576,
+      "m_star": 22,
+      "r": 3,
+      "r2_minus_3r_plus_1": 1
+    },
+    {
+      "N_star": 239,
+      "kappa_N": 6346,
+      "kappa_d": 6084,
+      "m_star": 75,
+      "r": 4,
+      "r2_minus_3r_plus_1": 5
+    },
+    {
+      "N_star": 599,
+      "kappa_N": 39866,
+      "kappa_d": 38416,
+      "m_star": 192,
+      "r": 5,
+      "r2_minus_3r_plus_1": 11
+    },
+    {
+      "N_star": 4031,
+      "kappa_N": 1805440,
+      "kappa_d": 1768900,
+      "m_star": 1323,
+      "r": 8,
+      "r2_minus_3r_plus_1": 41
+    },
+    {
+      "N_star": 9899,
+      "kappa_N": 10887800,
+      "kappa_d": 10732176,
+      "m_star": 3267,
+      "r": 10,
+      "r2_minus_3r_plus_1": 71
+    },
+    {
+      "N_star": 50401,
+      "kappa_N": 282251200,
+      "kappa_d": 280227600,
+      "m_star": 16726,
+      "r": 15,
+      "r2_minus_3r_plus_1": 181
+    },
+    {
+      "N_star": 159599,
+      "kappa_N": 2830204533,
+      "kappa_d": 2818123396,
+      "m_star": 53067,
+      "r": 20,
+      "r2_minus_3r_plus_1": 341
+    }
+  ],
+  "totality_threshold_r": 3,
+  "verified": true
+}

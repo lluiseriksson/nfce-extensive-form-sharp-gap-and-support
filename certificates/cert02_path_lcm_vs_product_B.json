@@ -1,0 +1,141 @@
+{
+  "cases": [
+    {
+      "L_divides_B": true,
+      "bit_ratio_B_over_L": "15/4",
+      "bits_B": 15,
+      "bits_L": 4,
+      "chance_depth_h": 2,
+      "leaves_N": 4,
+      "payoff_denom_D": 2
+    },
+    {
+      "L_divides_B": true,
+      "bit_ratio_B_over_L": "11/2",
+      "bits_B": 33,
+      "bits_L": 6,
+      "chance_depth_h": 2,
+      "leaves_N": 4,
+      "payoff_denom_D": 10
+    },
+    {
+      "L_divides_B": true,
+      "bit_ratio_B_over_L": "27/4",
+      "bits_B": 54,
+      "bits_L": 8,
+      "chance_depth_h": 2,
+      "leaves_N": 4,
+      "payoff_denom_D": 60
+    },
+    {
+      "L_divides_B": true,
+      "bit_ratio_B_over_L": "21/2",
+      "bits_B": 63,
+      "bits_L": 6,
+      "chance_depth_h": 4,
+      "leaves_N": 16,
+      "payoff_denom_D": 2
+    },
+    {
+      "L_divides_B": true,
+      "bit_ratio_B_over_L": "137/8",
+      "bits_B": 137,
+      "bits_L": 8,
+      "chance_depth_h": 4,
+      "leaves_N": 16,
+      "payoff_denom_D": 10
+    },
+    {
+      "L_divides_B": true,
+      "bit_ratio_B_over_L": "22",
+      "bits_B": 220,
+      "bits_L": 10,
+      "chance_depth_h": 4,
+      "leaves_N": 16,
+      "payoff_denom_D": 60
+    },
+    {
+      "L_divides_B": true,
+      "bit_ratio_B_over_L": "255/8",
+      "bits_B": 255,
+      "bits_L": 8,
+      "chance_depth_h": 6,
+      "leaves_N": 64,
+      "payoff_denom_D": 2
+    },
+    {
+      "L_divides_B": true,
+      "bit_ratio_B_over_L": "276/5",
+      "bits_B": 552,
+      "bits_L": 10,
+      "chance_depth_h": 6,
+      "leaves_N": 64,
+      "payoff_denom_D": 10
+    },
+    {
+      "L_divides_B": true,
+      "bit_ratio_B_over_L": "883/12",
+      "bits_B": 883,
+      "bits_L": 12,
+      "chance_depth_h": 6,
+      "leaves_N": 64,
+      "payoff_denom_D": 60
+    },
+    {
+      "L_divides_B": true,
+      "bit_ratio_B_over_L": "1023/10",
+      "bits_B": 1023,
+      "bits_L": 10,
+      "chance_depth_h": 8,
+      "leaves_N": 256,
+      "payoff_denom_D": 2
+    },
+    {
+      "L_divides_B": true,
+      "bit_ratio_B_over_L": "737/4",
+      "bits_B": 2211,
+      "bits_L": 12,
+      "chance_depth_h": 8,
+      "leaves_N": 256,
+      "payoff_denom_D": 10
+    },
+    {
+      "L_divides_B": true,
+      "bit_ratio_B_over_L": "505/2",
+      "bits_B": 3535,
+      "bits_L": 14,
+      "chance_depth_h": 8,
+      "leaves_N": 256,
+      "payoff_denom_D": 60
+    },
+    {
+      "L_divides_B": true,
+      "bit_ratio_B_over_L": "1365/4",
+      "bits_B": 4095,
+      "bits_L": 12,
+      "chance_depth_h": 10,
+      "leaves_N": 1024,
+      "payoff_denom_D": 2
+    },
+    {
+      "L_divides_B": true,
+      "bit_ratio_B_over_L": "4425/7",
+      "bits_B": 8850,
+      "bits_L": 14,
+      "chance_depth_h": 10,
+      "leaves_N": 1024,
+      "payoff_denom_D": 10
+    },
+    {
+      "L_divides_B": true,
+      "bit_ratio_B_over_L": "884",
+      "bits_B": 14144,
+      "bits_L": 16,
+      "chance_depth_h": 10,
+      "leaves_N": 1024,
+      "payoff_denom_D": 60
+    }
+  ],
+  "certificate": "cert02_path_lcm_vs_product_B",
+  "verified": true
+}

@@ -1,0 +1,96 @@
+{
+  "cases": [
+    {
+      "N_leaves": 7,
+      "V_nodes": 13,
+      "d_i": 2,
+      "internal_prefixes": 2,
+      "is_power_of_two": false,
+      "m": 3,
+      "max_depth": 2
+    },
+    {
+      "N_leaves": 13,
+      "V_nodes": 25,
+      "d_i": 4,
+      "internal_prefixes": 4,
+      "is_power_of_two": false,
+      "m": 5,
+      "max_depth": 3
+    },
+    {
+      "N_leaves": 16,
+      "V_nodes": 31,
+      "d_i": 5,
+      "internal_prefixes": 5,
+      "is_power_of_two": false,
+      "m": 6,
+      "max_depth": 3
+    },
+    {
+      "N_leaves": 19,
+      "V_nodes": 37,
+      "d_i": 6,
+      "internal_prefixes": 6,
+      "is_power_of_two": false,
+      "m": 7,
+      "max_depth": 3
+    },
+    {
+      "N_leaves": 25,
+      "V_nodes": 49,
+      "d_i": 8,
+      "internal_prefixes": 8,
+      "is_power_of_two": false,
+      "m": 9,
+      "max_depth": 4
+    },
+    {
+      "N_leaves": 28,
+      "V_nodes": 55,
+      "d_i": 9,
+      "internal_prefixes": 9,
+      "is_power_of_two": false,
+      "m": 10,
+      "max_depth": 4
+    },
+    {
+      "N_leaves": 34,
+      "V_nodes": 67,
+      "d_i": 11,
+      "internal_prefixes": 11,
+      "is_power_of_two": false,
+      "m": 12,
+      "max_depth": 4
+    },
+    {
+      "N_leaves": 43,
+      "V_nodes": 85,
+      "d_i": 14,
+      "internal_prefixes": 14,
+      "is_power_of_two": false,
+      "m": 15,
+      "max_depth": 4
+    },
+    {
+      "N_leaves": 73,
+      "V_nodes": 145,
+      "d_i": 24,
+      "internal_prefixes": 24,
+      "is_power_of_two": false,
+      "m": 25,
+      "max_depth": 5
+    },
+    {
+      "N_leaves": 298,
+      "V_nodes": 595,
+      "d_i": 99,
+      "internal_prefixes": 99,
+      "is_power_of_two": false,
+      "m": 100,
+      "max_depth": 7
+    }
+  ],
+  "certificate": "cert09_non_power_of_two_binary_trees",
+  "verified": true
+}

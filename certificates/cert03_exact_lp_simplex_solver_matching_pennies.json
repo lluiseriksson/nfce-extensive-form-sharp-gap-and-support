@@ -1,0 +1,46 @@
+{
+  "cases": [
+    {
+      "L": 2,
+      "active_support_size_r": 2,
+      "beats_eta_sharp_sq_margin": "81/2",
+      "exact_t_star": "1/4",
+      "mu_star": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    {
+      "L": 5,
+      "active_support_size_r": 2,
+      "beats_eta_sharp_sq_margin": "2601/2",
+      "exact_t_star": "1/10",
+      "mu_star": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    {
+      "L": 10,
+      "active_support_size_r": 2,
+      "beats_eta_sharp_sq_margin": "40401/2",
+      "exact_t_star": "1/20",
+      "mu_star": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    {
+      "L": 100,
+      "active_support_size_r": 2,
+      "beats_eta_sharp_sq_margin": "400040001/2",
+      "exact_t_star": "1/200",
+      "mu_star": [
+        "1/2",
+        "1/2"
+      ]
+    }
+  ],
+  "certificate": "cert03_exact_lp_simplex_solver_matching_pennies",
+  "verified": true
+}

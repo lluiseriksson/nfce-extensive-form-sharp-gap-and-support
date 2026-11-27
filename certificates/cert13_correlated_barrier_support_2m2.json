@@ -1,0 +1,45 @@
+{
+  "asymptotic_support_over_V2": "1/18",
+  "cases": [
+    {
+      "V_nodes": 15,
+      "m": 2,
+      "marginal_nash_regret": "1/12",
+      "nfce_support": 8,
+      "support_over_V2": "8/225"
+    },
+    {
+      "V_nodes": 21,
+      "m": 3,
+      "marginal_nash_regret": "1/12",
+      "nfce_support": 18,
+      "support_over_V2": "2/49"
+    },
+    {
+      "V_nodes": 27,
+      "m": 4,
+      "marginal_nash_regret": "1/12",
+      "nfce_support": 32,
+      "support_over_V2": "32/729"
+    },
+    {
+      "V_nodes": 33,
+      "m": 5,
+      "marginal_nash_regret": "1/12",
+      "nfce_support": 50,
+      "support_over_V2": "50/1089"
+    },
+    {
+      "V_nodes": 63,
+      "m": 10,
+      "marginal_nash_regret": "1/12",
+      "nfce_support": 200,
+      "support_over_V2": "200/3969"
+    }
+  ],
+  "certificate": "cert13_correlated_barrier_support_2m2",
+  "constant_marginal_regret": "1/12",
+  "exact_nfce_verified": true,
+  "source_game": "Battle of the Sexes normalized to [0,1]",
+  "verified": true
+}

@@ -1,0 +1,88 @@
+{
+  "author": "Lluis Eriksson",
+  "certificate_count": 16,
+  "certificates": [
+    {
+      "bytes": 1206,
+      "file": "cert01_hadamard_column_gap_comparison.json",
+      "sha256": "293bf75f0260ba8cc9ee57959108ae80fb795f5b432652b0a48f3b7b9089fdb1"
+    },
+    {
+      "bytes": 2996,
+      "file": "cert02_path_lcm_vs_product_B.json",
+      "sha256": "423c707788da79565ff9b1bab2957ba7b1c6dd1e6b78b326e5dda2b3b71e9036"
+    },
+    {
+      "bytes": 883,
+      "file": "cert03_exact_lp_simplex_solver_matching_pennies.json",
+      "sha256": "e83c026b0ebc70ee5704448fc3efe09307a84b7c25e27f0e9bb40bdf1cabf574"
+    },
+    {
+      "bytes": 309,
+      "file": "cert04_exact_lp_extensive_form_kuhn_tree.json",
+      "sha256": "f3060db4118408cc6408c00fea50dbadd73ce526d0ba8a7a882f312faa47522b"
+    },
+    {
+      "bytes": 651,
+      "file": "cert05_two_player_support_collapse.json",
+      "sha256": "2ab931143741523817b3123252f9d42995831dd77b49ea95037308a2192f85a3"
+    },
+    {
+      "bytes": 1377,
+      "file": "cert06_payoff_rank_compression_K_eff.json",
+      "sha256": "19626c829789c0d3a3d527a33349fc47204bf4c6d1e0ffaf5335c92fb59e2eec"
+    },
+    {
+      "bytes": 1525,
+      "file": "cert07_b_ary_matching_tree_exact_counts.json",
+      "sha256": "8dc9a060409a3400d8c2ddaba23a5ca57f127326f48f14055dacc2ac1af5eeba"
+    },
+    {
+      "bytes": 522,
+      "file": "cert08_ternary_matching_tree_exact_nfce.json",
+      "sha256": "082d2e4df29eea5ced7b2b952f124488211441f5b11aaf8b21accdfac82a75ee"
+    },
+    {
+      "bytes": 1803,
+      "file": "cert09_non_power_of_two_binary_trees.json",
+      "sha256": "b86bbedea7ee028e92da1b0d8612a7ca14e396fff81d23d951b6c20f66cfec06"
+    },
+    {
+      "bytes": 1311,
+      "file": "cert10_sharp_hardness_parameter_savings_kappa_d.json",
+      "sha256": "cd56d917fe310aaad613d4899ab8aec4af29f8e8f767ada7a467e9de77697553"
+    },
+    {
+      "bytes": 1365,
+      "file": "cert11_sharp_hardness_parameter_savings_kappa_v.json",
+      "sha256": "e0ea99eeba609cf406964aed8752da37b6e1be46500612fbc2814e73a8e1323e"
+    },
+    {
+      "bytes": 1237,
+      "file": "cert12_leaf_count_bound_kappa_N_hardness.json",
+      "sha256": "f2fba902af5cad844a5ddf198bcbdcb081ee30f0e40abd980faaf850121be2ab"
+    },
+    {
+      "bytes": 998,
+      "file": "cert13_correlated_barrier_support_2m2.json",
+      "sha256": "caf1e6a6fcea4652ec36a4e8ff52519e2f25ee93960a016dcc95ddfd172a4b7f"
+    },
+    {
+      "bytes": 2339,
+      "file": "cert14_parallel_matching_barrier_2q_players.json",
+      "sha256": "3dfc3ebcd39ed37b613a03af1fb3ccdb86dea7842edbc6d495c44d3f883f66ad"
+    },
+    {
+      "bytes": 707,
+      "file": "cert15_exact_3x3_simplex_determinant_stress.json",
+      "sha256": "abfee575c99c81a167038cada279684b5600b7c188a2289b8ff38b43328fdfc3"
+    },
+    {
+      "bytes": 420,
+      "file": "cert16_prefix_compression_exact_bfs.json",
+      "sha256": "9cc91df8b28eee164c7ba7cbb0e3be75dc096e0ff0aeb563d0b6fb7c13a0d52d"
+    }
+  ],
+  "paper": "Paper 115: Exponentially Sharper Rational LP Gaps, Effective Payoff-Rank Support Compression, and Sharp b-ary Matching-Tree PPAD-Hardness for Extensive-Form NFCE",
+  "zero_float_policy": true
+}

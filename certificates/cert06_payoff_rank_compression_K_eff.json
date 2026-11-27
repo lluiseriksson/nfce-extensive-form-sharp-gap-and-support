@@ -1,0 +1,80 @@
+{
+  "certificate": "cert06_payoff_rank_compression_K_eff",
+  "three_player_sparse_payoff": [
+    {
+      "K_chps": 19,
+      "K_eff": 10,
+      "d_i": 2,
+      "n": 3,
+      "r_i": 1,
+      "ratio": "19/10"
+    },
+    {
+      "K_chps": 37,
+      "K_eff": 13,
+      "d_i": 3,
+      "n": 3,
+      "r_i": 1,
+      "ratio": "37/13"
+    },
+    {
+      "K_chps": 61,
+      "K_eff": 31,
+      "d_i": 4,
+      "n": 3,
+      "r_i": 2,
+      "ratio": "61/31"
+    },
+    {
+      "K_chps": 91,
+      "K_eff": 37,
+      "d_i": 5,
+      "n": 3,
+      "r_i": 2,
+      "ratio": "91/37"
+    }
+  ],
+  "two_player_sparse_payoff": [
+    {
+      "K_chps": 41,
+      "K_eff": 11,
+      "K_rank": 11,
+      "compression_ratio": "41/11",
+      "d": 4,
+      "payoff_rank_r": 1
+    },
+    {
+      "K_chps": 41,
+      "K_eff": 21,
+      "K_rank": 21,
+      "compression_ratio": "41/21",
+      "d": 4,
+      "payoff_rank_r": 2
+    },
+    {
+      "K_chps": 85,
+      "K_eff": 29,
+      "K_rank": 29,
+      "compression_ratio": "85/29",
+      "d": 6,
+      "payoff_rank_r": 2
+    },
+    {
+      "K_chps": 145,
+      "K_eff": 55,
+      "K_rank": 55,
+      "compression_ratio": "29/11",
+      "d": 8,
+      "payoff_rank_r": 3
+    },
+    {
+      "K_chps": 221,
+      "K_eff": 45,
+      "K_rank": 45,
+      "compression_ratio": "221/45",
+      "d": 10,
+      "payoff_rank_r": 2
+    }
+  ],
+  "verified": true
+}

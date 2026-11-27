@@ -1,0 +1,38 @@
+{
+  "asymptotic_diagonal_ratio": "2",
+  "certificate": "cert05_two_player_support_collapse",
+  "diagonal_samples": [
+    {
+      "K": 5,
+      "d": 1,
+      "kappa_d": 4,
+      "ratio_K_over_kd": "5/4"
+    },
+    {
+      "K": 13,
+      "d": 2,
+      "kappa_d": 9,
+      "ratio_K_over_kd": "13/9"
+    },
+    {
+      "K": 61,
+      "d": 5,
+      "kappa_d": 36,
+      "ratio_K_over_kd": "61/36"
+    },
+    {
+      "K": 221,
+      "d": 10,
+      "kappa_d": 121,
+      "ratio_K_over_kd": "221/121"
+    },
+    {
+      "K": 841,
+      "d": 20,
+      "kappa_d": 441,
+      "ratio_K_over_kd": "841/441"
+    }
+  ],
+  "pairs_verified": 400,
+  "verified": true
+}

@@ -1,0 +1,68 @@
+{
+  "certificate": "cert10_sharp_hardness_parameter_savings_kappa_d",
+  "max_V_reduction_factor": "196787/12353",
+  "min_V_reduction_factor": "196877/23315",
+  "r_range": [
+    2,
+    20
+  ],
+  "samples": [
+    {
+      "V_chps": 387,
+      "V_reduction_factor": "129/11",
+      "V_star": 33,
+      "m_chps": 64,
+      "m_star": 5,
+      "r": 2
+    },
+    {
+      "V_chps": 1545,
+      "V_reduction_factor": "515/41",
+      "V_star": 123,
+      "m_chps": 256,
+      "m_star": 19,
+      "r": 3
+    },
+    {
+      "V_chps": 6171,
+      "V_reduction_factor": "2057/211",
+      "V_star": 633,
+      "m_chps": 1024,
+      "m_star": 101,
+      "r": 5
+    },
+    {
+      "V_chps": 24645,
+      "V_reduction_factor": "8215/921",
+      "V_star": 2763,
+      "m_chps": 4096,
+      "m_star": 449,
+      "r": 8
+    },
+    {
+      "V_chps": 49259,
+      "V_reduction_factor": "49259/5513",
+      "V_star": 5513,
+      "m_chps": 8192,
+      "m_star": 901,
+      "r": 10
+    },
+    {
+      "V_chps": 196845,
+      "V_reduction_factor": "65615/6381",
+      "V_star": 19143,
+      "m_chps": 32768,
+      "m_star": 3151,
+      "r": 15
+    },
+    {
+      "V_chps": 393633,
+      "V_reduction_factor": "131211/15341",
+      "V_star": 46023,
+      "m_chps": 65536,
+      "m_star": 7601,
+      "r": 20
+    }
+  ],
+  "verified": true
+}

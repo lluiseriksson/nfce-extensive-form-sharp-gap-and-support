@@ -1,0 +1,52 @@
+{
+  "all_strictly_sharper": true,
+  "cases": [
+    {
+      "K": 13,
+      "bit_length_reduction_ratio": "167/34",
+      "bits_B": 21,
+      "bits_L": 4,
+      "bits_inv_eta_chps": 334,
+      "bits_inv_eta_sharp": 68,
+      "name": "small_2p_d2_h2_D2"
+    },
+    {
+      "K": 41,
+      "bit_length_reduction_ratio": "2405/379",
+      "bits_B": 52,
+      "bits_L": 7,
+      "bits_inv_eta_chps": 2405,
+      "bits_inv_eta_sharp": 379,
+      "name": "kuhn_like_d4_h3_D10"
+    },
+    {
+      "K": 51,
+      "bit_length_reduction_ratio": "95/16",
+      "bits_B": 30,
+      "bits_L": 4,
+      "bits_inv_eta_chps": 1805,
+      "bits_inv_eta_sharp": 304,
+      "name": "matching_m4_r2_D4"
+    },
+    {
+      "K": 127,
+      "bit_length_reduction_ratio": "14746/547",
+      "bits_B": 339,
+      "bits_L": 10,
+      "bits_inv_eta_chps": 44238,
+      "bits_inv_eta_sharp": 1641,
+      "name": "binary_chance_h6_D10"
+    },
+    {
+      "K": 10,
+      "bit_length_reduction_ratio": "15/11",
+      "bits_B": 4,
+      "bits_L": 4,
+      "bits_inv_eta_chps": 75,
+      "bits_inv_eta_sharp": 55,
+      "name": "same_denom_L_eq_B_K10"
+    }
+  ],
+  "certificate": "cert01_hadamard_column_gap_comparison",
+  "verified": true
+}

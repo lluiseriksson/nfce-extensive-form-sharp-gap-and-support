@@ -1,0 +1,26 @@
+{
+  "cases": [
+    {
+      "N_leaves": 9,
+      "V_nodes": 13,
+      "binary_infosets_for_same_m": 2,
+      "d_i": 2,
+      "depth_k": 1,
+      "infosets_per_player": 1,
+      "labels_m": 3,
+      "nfce_support_m2": 9
+    },
+    {
+      "N_leaves": 33,
+      "V_nodes": 49,
+      "binary_infosets_for_same_m": 8,
+      "d_i": 8,
+      "depth_k": 2,
+      "infosets_per_player": 4,
+      "labels_m": 9,
+      "nfce_support_m2": 81
+    }
+  ],
+  "certificate": "cert08_ternary_matching_tree_exact_nfce",
+  "verified": true
+}
